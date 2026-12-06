@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ملتقى الجادة · أنسنة المنطقة الأكاديمية بجامعة الملك سعود</title>
-<meta name="description" content="العرض التقديمي والبوستر الرقمي لمشروع أنسنة المنطقة الأكاديمية بجامعة الملك سعود، جائزة الأمير عبدالعزيز بن عياف لأنسنة المدن 2026.">
+<meta name="description" content="العرض التقديمي والبوستر الرقمي · ملتقى الجادة">
 <meta name="theme-color" content="#F4EEE5">
 <meta property="og:title" content="ملتقى الجادة · أنسنة المنطقة الأكاديمية بجامعة الملك سعود">
 <meta property="og:image" content="assets/slides/01.jpg">
@@ -177,17 +177,17 @@ section{padding:84px 0}
 @media (max-width:640px){.pz{grid-template-columns:1fr;gap:24px}.pz .thumb{width:62%;margin:auto}}
 
 /* team */
-#team{padding-top:70px}
-.tm{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.pp{display:flex;flex-direction:column;align-items:flex-start;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:.35s var(--ease)}
-.pp:hover{transform:translateY(-3px);border-color:var(--ksu);box-shadow:0 24px 40px -30px rgba(10,110,158,.55)}
-.pp .av{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:24px;font-weight:700;color:var(--gold-d);background:radial-gradient(circle at 30% 30%,var(--paper),var(--dune));border:1px solid var(--gold)}
-.pp h3{font-size:18px;font-weight:600;line-height:1.4}
-.pp .li{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ksu-d)}
-.pp .li svg{width:18px;height:18px;fill:currentColor}
-.pp:hover .li{color:var(--ksu)}
-@media (max-width:900px){.tm{grid-template-columns:1fr 1fr}}
-@media (max-width:420px){.pp{padding:16px}.pp h3{font-size:16px}}
+#team{padding:56px 0 72px}
+#team .sh{justify-content:center;text-align:center;margin-bottom:26px}
+.tm{display:flex;justify-content:center;flex-wrap:wrap;gap:14px 34px}
+.pp{display:flex;flex-direction:column;align-items:center;gap:10px;width:118px;text-align:center}
+.pp .ph{position:relative;width:76px;height:76px}
+.pp .ph img{width:100%;height:100%;border-radius:50%;object-fit:cover;padding:3px;background:var(--paper);box-shadow:0 0 0 1.5px var(--gold),0 14px 24px -16px rgba(42,34,28,.6);transition:.35s var(--ease)}
+.pp .ph i{position:absolute;bottom:-2px;left:-2px;width:26px;height:26px;border-radius:50%;background:var(--ksu-d);display:grid;place-items:center;border:2px solid var(--sand);transition:.3s}
+.pp .ph i svg{width:12px;height:12px;fill:#fff}
+.pp:hover .ph img{transform:translateY(-3px);box-shadow:0 0 0 2px var(--ksu),0 18px 26px -16px rgba(10,110,158,.6)}
+.pp:hover .ph i{background:var(--ksu)}
+.pp span{font-size:14px;font-weight:600;line-height:1.45;color:var(--ink)}
 footer li a:hover{color:var(--paper);text-decoration:underline}
 /* footer */
 footer{background:var(--ink);color:#d8ccbb;padding:56px 0 40px;position:relative}
@@ -233,8 +233,7 @@ footer .cp{margin-top:40px;padding-top:20px;border-top:1px solid #43382e;font-si
     </div>
     <nav>
       <a href="#deck">العرض</a>
-      <a href="#highlights">أبرز ما فيه</a>
-      <a href="#poster">البوستر</a>
+            <a href="#poster">البوستر</a>
       <a href="#team">الفريق</a>
       <a class="pri" href="#deck" data-open="1">ابدأ العرض</a>
     </nav>
@@ -246,40 +245,28 @@ footer .cp{margin-top:40px;padding-top:20px;border-top:1px solid #43382e;font-si
     <div>
       <div class="kicker"><b></b>جائزة الأمير عبدالعزيز بن عياف لأنسنة المدن · 2026</div>
       <h1>ملتقى <span>الجادة</span></h1>
-      <p class="sub">أنسنة المنطقة الأكاديمية بجامعة الملك سعود: من هيمنة السيارة إلى جادة تجمع الطرق.</p>
-      <p class="note">شاهدت البوستر؟ العرض التقديمي يروي القصة كاملة في 20 شريحة: تحليل الموقع، ومفهوم الأنسنة ورؤيتنا، ثم الفكرة حتى المخطط العام.</p>
+      <p class="sub">أنسنة المنطقة الأكاديمية بجامعة الملك سعود</p>
+      
       <div class="cta">
         <a class="btn" href="#deck" data-open="1">
           <span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span>
-          <span>شاهد العرض التقديمي<small>20 شريحة · 3 فصول</small></span>
+          <span>شاهد العرض التقديمي</span>
         </a>
-        <a class="link2" href="#poster">أو افتح البوستر الرقمي</a>
+        <a class="link2" href="#poster">البوستر الرقمي</a>
       </div>
     </div>
     <div class="art">
       <img class="star" src="assets/img/star.webp" alt="" aria-hidden="true">
       <img class="land" src="assets/img/landmark.webp" alt="مجسم المعلم: ملتقى الجادة">
-      <div class="tag">المعلم<b>ملتقى الجادة</b></div>
+      
     </div>
-  </div>
-  <div class="wrap stats">
-    <div><b>20</b><span>شريحة في العرض</span></div>
-    <div><b>450<small style="font-size:16px">m</small></b><span>أقصى مسافة مشي للكليات</span></div>
-    <div><b>6</b><span>دقائق من الموقف للكلية</span></div>
-    <div><b>68%</b><span>مساحات مفتوحة في المخطط</span></div>
   </div>
   <div class="najdi" style="margin-top:0"></div>
 </section>
 
 <section id="deck">
   <div class="wrap">
-    <div class="sh rv">
-      <div>
-        <div class="num">العرض التقديمي</div>
-        <h2>القصة كاملة، شريحة شريحة</h2>
-      </div>
-      <p>تنقّل بين الفصول الثلاثة، أو اسحب الشريحة بإصبعك. اضغط «ملء الشاشة» لقراءة الخرائط والتفاصيل بوضوح.</p>
-    </div>
+    <div class="sh rv"><h2>العرض التقديمي</h2></div>
 
     <div class="chapters" id="chapters"></div>
 
@@ -302,78 +289,19 @@ footer .cp{margin-top:40px;padding-top:20px;border-top:1px solid #43382e;font-si
         <a class="pill" href="assets/humanization-deck.pdf" download><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>PDF</a>
       </div>
     </div>
-    <div class="rotate"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M3 14a9 9 0 0 0 6 6"/></svg>للتفاصيل: افتح ملء الشاشة وأدر جهازك أفقيًا</div>
+    <div class="rotate"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M3 14a9 9 0 0 0 6 6"/></svg>أدر جهازك أفقيًا</div>
 
     <div class="thumbs" id="thumbs"></div>
   </div>
 </section>
 
-<section id="highlights">
-  <div class="wrap">
-    <div class="sh rv">
-      <div>
-        <div class="num">ما لا يتسع له البوستر</div>
-        <h2>أبرز ما في العرض</h2>
-      </div>
-      <p>كل بطاقة تفتح الشريحة التي تشرحها.</p>
-    </div>
-    <div class="hl">
-      <button class="card feat rv" data-go="17">
-        <img src="assets/img/star-dark.webp" alt="" style="object-fit:contain;padding:8%">
-        <div class="in">
-          <div class="k">المعلم <em>17</em></div>
-          <h3>«الطريق الذي يجمع الطرق»</h3>
-          <p>معلم حضري يلتقي فيه مسار الجادة؛ أضلاع شعاعية بحجر رملي ونقش نجدي مستوحى من الدرعية، تحمل هوية جامعة الملك سعود.</p>
-          <span class="go">افتح الشريحة ←</span>
-        </div>
-      </button>
-      <button class="card rv" data-go="4">
-        <div class="k">تحليل الموقع <em>04–08</em></div>
-        <h3>خمس قراءات للموقع</h3>
-        <p>الاستعمالات، المناخ والظل، تدرج الشوارع، هيمنة المواقف السطحية، والنقل العام.</p>
-        <span class="go">ابدأ من التحليل ←</span>
-      </button>
-      <button class="card rv" data-go="16">
-        <div class="k">قياس مسافة الوصول <em>16</em></div>
-        <div class="big">450m <s>بدل 773m</s></div>
-        <p>من 10 دقائق مشي في ممرات غير مهيأة إلى 6 دقائق عبر ممر الكليات المتصل بالمواقف متعددة الأدوار.</p>
-        <span class="go">شاهد المقارنة ←</span>
-      </button>
-      <button class="card rv" data-go="10">
-        <div class="k">المبدأ والرؤية <em>10–12</em></div>
-        <h3>من جين جاكوبز إلى مدينة الـ 15 دقيقة</h3>
-        <p>مفهوم الأنسنة وتطوره، ثم رؤيتنا في ثلاثة موجهات: الجادة محور بصري، تقليل الاعتماد على السيارة، وممرات ضيقة اجتماعية.</p>
-        <span class="go">اقرأ الرؤية ←</span>
-      </button>
-      <button class="card rv" data-go="18">
-        <div class="k">الأثاث وهوية الفراغات <em>18–19</em></div>
-        <h3>9 عناصر بلغة واحدة</h3>
-        <p>لوحات إرشادية، جلسات مظللة، مواقف دراجات، لوحة معلومات ذكية، ممر مظلل وإنارة، بين العمارة النجدية وهوية الجامعة.</p>
-        <span class="go">تصفح العناصر ←</span>
-      </button>
-    </div>
-  </div>
-</section>
 
-<section id="scenes">
-  <div class="wrap">
-    <div class="sh rv"><div><div class="num">المشاهد التصميمية</div><h2>كيف سيبدو المكان</h2></div></div>
-    <div class="sc rv">
-      <figure><img src="assets/img/plaza.jpg" alt="ملتقى الجادة" loading="lazy"><figcaption>ملتقى الجادة</figcaption></figure>
-      <figure><img src="assets/img/street.jpg" alt="المنطقة التجارية" loading="lazy"><figcaption>المنطقة التجارية</figcaption></figure>
-      <figure><img src="assets/img/seating.jpg" alt="جلسة هادئة" loading="lazy"><figcaption>جلسة هادئة</figcaption></figure>
-      <figure style="grid-column:2/-1"><img src="assets/img/corridor.jpg" alt="المواقف وممر الكليات" loading="lazy"><figcaption>المواقف وممر الكليات</figcaption></figure>
-    </div>
-  </div>
-</section>
 
 <section id="poster">
   <div class="wrap pz rv">
     <button class="thumb" id="openPoster" aria-label="افتح البوستر"><img src="assets/img/poster-sm.jpg" alt="البوستر" loading="lazy"></button>
     <div>
-      <div class="sh" style="margin:0"><div class="num">البوستر الرقمي</div></div>
-      <h2>البوستر بدقة كاملة</h2>
-      <p>النسخة الرقمية من البوستر المعروض، قابلة للتكبير لقراءة القطاعات والبدائل التصميمية ومعايير التقييم.</p>
+      <h2>البوستر الرقمي</h2>
       <div class="row">
         <button class="pill dark" id="openPoster2"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>عرض البوستر</button>
         <a class="pill" href="#deck" data-open="1">العودة للعرض</a>
@@ -384,8 +312,8 @@ footer .cp{margin-top:40px;padding-top:20px;border-top:1px solid #43382e;font-si
 
 <section id="team">
   <div class="wrap">
-    <div class="sh rv"><div><div class="num">تواصل معنا</div><h2>الفريق على لينكدإن</h2></div><p>يسعدنا تواصلك ورأيك في المشروع.</p></div>
-    <div class="tm"><a class="pp rv" href="https://www.linkedin.com/in/eyad-alsulami-782717363" target="_blank" rel="noopener"><span class="av">إ</span><h3>إياد بندر السلمي</h3><span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</span></a><a class="pp rv" href="https://www.linkedin.com/in/abdullah-al-mohammadi-477955216" target="_blank" rel="noopener"><span class="av">ع</span><h3>عبدالله طلال المحمدي</h3><span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</span></a><a class="pp rv" href="https://www.linkedin.com/in/hani-bafadhl-9809a7415" target="_blank" rel="noopener"><span class="av">ه</span><h3>هاني صالح بافضل</h3><span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</span></a><a class="pp rv" href="https://www.linkedin.com/in/mosab-ibraheem-6a5734399" target="_blank" rel="noopener"><span class="av">م</span><h3>مصعب إبراهيم</h3><span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</span></a></div>
+    <div class="sh rv"><h2>الفريق</h2></div>
+    <div class="tm rv"><a class="pp" href="https://www.linkedin.com/in/eyad-alsulami-782717363" target="_blank" rel="noopener" aria-label="إياد بندر السلمي على LinkedIn"><span class="ph"><img src="assets/team/eyad.webp" alt="إياد بندر السلمي" loading="lazy" width="76" height="76"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></i></span><span>إياد بندر السلمي</span></a><a class="pp" href="https://www.linkedin.com/in/abdullah-al-mohammadi-477955216" target="_blank" rel="noopener" aria-label="عبدالله طلال المحمدي على LinkedIn"><span class="ph"><img src="assets/team/abdullah.webp" alt="عبدالله طلال المحمدي" loading="lazy" width="76" height="76"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></i></span><span>عبدالله طلال المحمدي</span></a><a class="pp" href="https://www.linkedin.com/in/hani-bafadhl-9809a7415" target="_blank" rel="noopener" aria-label="هاني صالح بافضل على LinkedIn"><span class="ph"><img src="assets/team/hani.webp" alt="هاني صالح بافضل" loading="lazy" width="76" height="76"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></i></span><span>هاني صالح بافضل</span></a><a class="pp" href="https://www.linkedin.com/in/mosab-ibraheem-6a5734399" target="_blank" rel="noopener" aria-label="مصعب إبراهيم على LinkedIn"><span class="ph"><img src="assets/team/mosab.webp" alt="مصعب إبراهيم" loading="lazy" width="76" height="76"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></i></span><span>مصعب إبراهيم</span></a></div>
   </div>
 </section>
 
@@ -395,7 +323,7 @@ footer .cp{margin-top:40px;padding-top:20px;border-top:1px solid #43382e;font-si
     <div class="ft">
       <div>
         <h4>مشروع أنسنة المنطقة الأكاديمية بجامعة الملك سعود</h4>
-        <p style="font-size:14.5px">مشاركة فريق «ملتقى الجادة» في جائزة الأمير عبدالعزيز بن عياف لأنسنة المدن، 2026م · 1448هـ.</p>
+        
         <div class="lg"><img class="aw" src="assets/img/award.png" alt=""><img class="ks" src="assets/img/ksu.png" alt=""></div>
       </div>
       <div>
@@ -436,7 +364,7 @@ const C=[[1,"تحليل الموقع",3,8],[2,"المبدأ والرؤية",9,12
 const pad=n=>String(n).padStart(2,"0"), src=n=>`assets/slides/${pad(n)}.jpg`;
 let i=1; const N=S.length, $=s=>document.querySelector(s);
 const chEl=$("#chapters"), thEl=$("#thumbs");
-C.forEach(([k,t,a,b])=>{const e=document.createElement("button");e.className="chap";e.dataset.go=a;e.innerHTML=`<b>${pad(k)}</b><div><span>${t}</span><small>الشرائح <span dir="ltr">${pad(a)}–${pad(b)}</span></small></div>`;chEl.append(e)});
+C.forEach(([k,t,a,b])=>{const e=document.createElement("button");e.className="chap";e.dataset.go=a;e.innerHTML=`<b>${pad(k)}</b><div><span>${t}</span></div>`;chEl.append(e)});
 S.forEach((s,k)=>{const e=document.createElement("button");e.dataset.go=k+1;e.setAttribute("aria-label",s[0]);e.innerHTML=`<img src="assets/thumbs/${pad(k+1)}.jpg" alt="" loading="lazy"><span>${pad(k+1)}</span>`;thEl.append(e)});
 const pre=n=>{if(n>=1&&n<=N){const im=new Image();im.src=src(n)}};
 function show(n,instant){
