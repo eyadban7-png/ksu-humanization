@@ -176,6 +176,19 @@ section{padding:84px 0}
 .pz .row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
 @media (max-width:640px){.pz{grid-template-columns:1fr;gap:24px}.pz .thumb{width:62%;margin:auto}}
 
+/* team */
+#team{padding-top:70px}
+.tm{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pp{display:flex;flex-direction:column;align-items:flex-start;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:.35s var(--ease)}
+.pp:hover{transform:translateY(-3px);border-color:var(--ksu);box-shadow:0 24px 40px -30px rgba(10,110,158,.55)}
+.pp .av{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:24px;font-weight:700;color:var(--gold-d);background:radial-gradient(circle at 30% 30%,var(--paper),var(--dune));border:1px solid var(--gold)}
+.pp h3{font-size:18px;font-weight:600;line-height:1.4}
+.pp .li{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ksu-d)}
+.pp .li svg{width:18px;height:18px;fill:currentColor}
+.pp:hover .li{color:var(--ksu)}
+@media (max-width:900px){.tm{grid-template-columns:1fr 1fr}}
+@media (max-width:420px){.pp{padding:16px}.pp h3{font-size:16px}}
+footer li a:hover{color:var(--paper);text-decoration:underline}
 /* footer */
 footer{background:var(--ink);color:#d8ccbb;padding:56px 0 40px;position:relative}
 footer .najdi{position:absolute;top:-13px;left:0;right:0;filter:brightness(.5) sepia(1) hue-rotate(-10deg) saturate(.2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M0 14 L7 5 L14 14 Z M14 14 L21 5 L28 14 Z' fill='%232A221C'/%3E%3C/svg%3E");filter:none;opacity:1}
@@ -222,6 +235,7 @@ footer .cp{margin-top:40px;padding-top:20px;border-top:1px solid #43382e;font-si
       <a href="#deck">العرض</a>
       <a href="#highlights">أبرز ما فيه</a>
       <a href="#poster">البوستر</a>
+      <a href="#team">الفريق</a>
       <a class="pri" href="#deck" data-open="1">ابدأ العرض</a>
     </nav>
   </div>
@@ -368,6 +382,13 @@ footer .cp{margin-top:40px;padding-top:20px;border-top:1px solid #43382e;font-si
   </div>
 </section>
 
+<section id="team">
+  <div class="wrap">
+    <div class="sh rv"><div><div class="num">تواصل معنا</div><h2>الفريق على لينكدإن</h2></div><p>يسعدنا تواصلك ورأيك في المشروع.</p></div>
+    <div class="tm"><a class="pp rv" href="https://www.linkedin.com/in/eyad-alsulami-782717363" target="_blank" rel="noopener"><span class="av">إ</span><h3>إياد بندر السلمي</h3><span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</span></a><a class="pp rv" href="https://www.linkedin.com/in/abdullah-al-mohammadi-477955216" target="_blank" rel="noopener"><span class="av">ع</span><h3>عبدالله طلال المحمدي</h3><span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</span></a><a class="pp rv" href="https://www.linkedin.com/in/hani-bafadhl-9809a7415" target="_blank" rel="noopener"><span class="av">ه</span><h3>هاني صالح بافضل</h3><span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</span></a><a class="pp rv" href="https://www.linkedin.com/in/mosab-ibraheem-6a5734399" target="_blank" rel="noopener"><span class="av">م</span><h3>مصعب إبراهيم</h3><span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</span></a></div>
+  </div>
+</section>
+
 <footer>
   <div class="najdi"></div>
   <div class="wrap">
@@ -379,7 +400,7 @@ footer .cp{margin-top:40px;padding-top:20px;border-top:1px solid #43382e;font-si
       </div>
       <div>
         <h4>الفريق</h4>
-        <ul><li>هاني صالح بافضل</li><li>عبدالله طلال المحمدي</li><li>إياد بندر السلمي</li></ul>
+        <ul><li><a href="https://www.linkedin.com/in/hani-bafadhl-9809a7415" target="_blank" rel="noopener">هاني صالح بافضل</a></li><li><a href="https://www.linkedin.com/in/abdullah-al-mohammadi-477955216" target="_blank" rel="noopener">عبدالله طلال المحمدي</a></li><li><a href="https://www.linkedin.com/in/eyad-alsulami-782717363" target="_blank" rel="noopener">إياد بندر السلمي</a></li></ul>
       </div>
       <div>
         <h4>الجهة</h4>
