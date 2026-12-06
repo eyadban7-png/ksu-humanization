@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ملتقى الجادة · أنسنة المنطقة الأكاديمية بجامعة الملك سعود</title>
+<meta name="description" content="العرض التقديمي والبوستر الرقمي لمشروع أنسنة المنطقة الأكاديمية بجامعة الملك سعود، جائزة الأمير عبدالعزيز بن عياف لأنسنة المدن 2026.">
+<meta name="theme-color" content="#F4EEE5">
+<meta property="og:title" content="ملتقى الجادة · أنسنة المنطقة الأكاديمية بجامعة الملك سعود">
+<meta property="og:image" content="assets/slides/01.jpg">
+<link rel="icon" href="assets/img/star.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/slides/01.jpg">
+<style>
+:root{
+  --sand:#F4EEE5; --paper:#FBF7F0; --dune:#E9E0D3; --line:#D9CDBC;
+  --taupe:#8A7766; --earth:#5E4C3E; --ink:#2A221C;
+  --gold:#C49A63; --gold-d:#9A7343; --clay:#A9673F;
+  --ksu:#0A88C3; --ksu-d:#0A6E9E;
+  --r:18px; --ease:cubic-bezier(.2,.7,.2,1);
+  --najdi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M0 14 L7 5 L14 14 Z M14 14 L21 5 L28 14 Z' fill='%23C49A63'/%3E%3Cpath d='M5.5 12.5 L7 10.6 L8.5 12.5Z M19.5 12.5 L21 10.6 L22.5 12.5Z' fill='%23FBF7F0'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--sand);color:var(--ink);line-height:1.75;font-feature-settings:"lnum";overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.en{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:11px;font-weight:500;direction:ltr;display:inline-block}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.najdi{height:14px;background:var(--najdi) repeat-x center/28px 14px;opacity:.9}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:30;background:rgba(244,238,229,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.top .logos{display:flex;align-items:center;gap:14px}
+.top .logos img.aw{height:34px}
+.top .logos img.ks{height:36px}
+.top .logos i{width:1px;height:28px;background:var(--line)}
+.top nav{display:flex;gap:6px}
+.top nav a{font-size:14px;font-weight:500;padding:8px 14px;border-radius:99px;color:var(--earth);transition:.25s}
+.top nav a:hover{background:var(--dune)}
+.top nav a.pri{background:var(--ink);color:var(--paper)}
+@media (max-width:640px){.top nav a:not(.pri){display:none}.top .logos img.aw{height:28px}.top .logos img.ks{height:30px}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 0}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(60% 50% at 25% 60%,rgba(196,154,99,.22),transparent 70%),
+  radial-gradient(40% 40% at 90% 10%,rgba(10,136,195,.08),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:20px}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--taupe);font-size:14px;font-weight:500}
+.kicker b{width:34px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(44px,7.2vw,92px);line-height:1.05;font-weight:700;letter-spacing:-.01em;margin:18px 0 10px;color:var(--ink)}
+.hero h1 span{color:var(--gold-d)}
+.hero .sub{font-size:clamp(17px,2vw,22px);color:var(--earth);font-weight:500;max-width:30ch}
+.hero .note{margin-top:22px;padding:16px 18px;border-inline-start:3px solid var(--ksu);background:rgba(251,247,240,.7);border-radius:0 12px 12px 0;color:var(--earth);font-size:15px;max-width:46ch}
+[dir=rtl] .hero .note{border-radius:12px 0 0 12px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--paper);padding:16px 26px 16px 18px;border-radius:99px;font-size:18px;font-weight:600;box-shadow:0 14px 30px -14px rgba(42,34,28,.55);transition:transform .3s var(--ease),box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px -14px rgba(42,34,28,.6)}
+.btn .play{width:38px;height:38px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
+.btn .play svg{width:14px;height:14px;fill:var(--ink);transform:scaleX(-1)}
+.btn small{display:block;font-size:12.5px;font-weight:400;opacity:.7;margin-top:-2px}
+.link2{color:var(--taupe);font-size:15px;font-weight:500;border-bottom:1px solid var(--line);padding-bottom:2px}
+.link2:hover{color:var(--ink);border-color:var(--ink)}
+.art{position:relative;aspect-ratio:1/1;max-height:600px}
+.art .star{position:absolute;inset:4%;opacity:.1;animation:spin 140s linear infinite}
+.art .land{position:absolute;inset:auto 0 0 0;width:100%;filter:drop-shadow(0 30px 40px rgba(94,76,62,.28))}
+.art .tag{position:absolute;top:10%;inset-inline-start:2%;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13px;color:var(--earth);box-shadow:0 10px 24px -16px rgba(0,0,0,.3)}
+.art .tag b{display:block;font-size:17px;color:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .wrap.stats{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);margin-top:34px}
+.stats div{padding:20px 8px;border-inline-start:1px solid var(--line);text-align:center}
+.stats div:first-child{border:0}
+.stats b{display:block;font-size:30px;font-weight:600;line-height:1.2;color:var(--ink)}
+.stats span{font-size:13px;color:var(--taupe)}
+@media (max-width:860px){
+  .hero .wrap.stats{grid-template-columns:repeat(2,1fr)}
+  .hero{padding-top:30px}
+  .hero .wrap{grid-template-columns:1fr}
+  .art{order:-1;max-width:440px;width:100%;margin:0 auto -10px}
+  .stats div:nth-child(3){border:0}
+  .stats div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+
+/* section heads */
+section{padding:84px 0}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:30px;flex-wrap:wrap}
+.sh .num{font-size:14px;color:var(--gold-d);font-weight:600;display:flex;gap:10px;align-items:center}
+.sh .num::after{content:"";width:40px;height:1px;background:var(--gold)}
+.sh h2{font-size:clamp(30px,4.2vw,48px);line-height:1.15;font-weight:700;margin-top:6px}
+.sh p{color:var(--earth);max-width:52ch;font-size:16px}
+
+/* presentation viewer */
+#deck{background:var(--paper);border-block:1px solid var(--line)}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.chap{display:flex;gap:14px;align-items:center;text-align:start;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--sand);transition:.3s var(--ease)}
+.chap b{font-size:26px;font-weight:300;color:var(--taupe);line-height:1}
+.chap span{display:block;font-weight:600;font-size:15.5px;line-height:1.4}
+.chap small{color:var(--taupe);font-size:12.5px}
+.chap:hover{border-color:var(--gold)}
+.chap.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chap.on b{color:var(--gold)} .chap.on small{color:#cbbfae}
+@media (max-width:700px){.chapters{grid-template-columns:1fr;gap:6px}.chap{padding:10px 14px}.chap b{font-size:20px}}
+.stage{position:relative;border-radius:var(--r);overflow:hidden;background:#EDE7DE;box-shadow:0 40px 80px -50px rgba(42,34,28,.55),0 0 0 1px var(--line);aspect-ratio:16/9;touch-action:pan-y pinch-zoom}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .35s var(--ease)}
+.stage img.fade{opacity:0}
+.stage .hit{position:absolute;top:0;bottom:0;width:22%;z-index:2}
+.stage .hit.prev{right:0}.stage .hit.next{left:0}
+.ctrl{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:16px;flex-wrap:wrap}
+.ctrl .nav{display:flex;align-items:center;gap:10px}
+.rb{width:50px;height:50px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:var(--sand);transition:.25s}
+.rb:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.rb svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+.count{font-size:15px;color:var(--taupe);min-width:70px;text-align:center;direction:ltr}
+.count b{color:var(--ink);font-size:22px;font-weight:600}
+.ttl{flex:1;min-width:200px;font-weight:600;font-size:17px}
+.ttl small{display:block;font-weight:400;color:var(--taupe);font-size:13px}
+.tools{display:flex;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:99px;border:1px solid var(--line);font-size:14px;font-weight:500;background:var(--sand);transition:.25s}
+.pill:hover{border-color:var(--ink)}
+.pill svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+.pill.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.bar{height:3px;background:var(--dune);border-radius:3px;margin-top:16px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ksu),var(--gold));width:5%;transition:width .4s var(--ease);margin-inline-start:0}
+.thumbs{display:flex;gap:10px;overflow-x:auto;padding:16px 2px 6px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.thumbs button{flex:0 0 150px;scroll-snap-align:start;border-radius:10px;overflow:hidden;position:relative;outline:2px solid transparent;outline-offset:2px;transition:.25s;opacity:.72}
+.thumbs button:hover{opacity:1}
+.thumbs button.on{outline-color:var(--gold-d);opacity:1}
+.thumbs button span{position:absolute;bottom:5px;inset-inline-start:6px;background:rgba(42,34,28,.8);color:#fff;font-size:11px;padding:0 7px;border-radius:6px;direction:ltr}
+.rotate{display:none;align-items:center;gap:8px;color:var(--taupe);font-size:13px;margin-top:10px}
+@media (max-width:700px) and (orientation:portrait){.rotate{display:flex}.ctrl .ttl{order:-1;flex-basis:100%}}
+
+/* highlights */
+.hl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px;text-align:start;transition:.35s var(--ease);overflow:hidden}
+.card:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 24px 40px -30px rgba(94,76,62,.6)}
+.card .k{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--taupe)}
+.card .k em{font-style:normal;background:var(--dune);padding:2px 10px;border-radius:99px;direction:ltr}
+.card h3{font-size:20px;line-height:1.4;font-weight:600}
+.card p{color:var(--earth);font-size:14.5px}
+.card .big{font-size:38px;font-weight:600;line-height:1.1;color:var(--ksu-d)}
+.card .big s{text-decoration:none;color:var(--taupe);font-size:22px;font-weight:400}
+.card .go{margin-top:auto;padding-top:8px;font-size:13.5px;font-weight:600;color:var(--gold-d)}
+.card.feat{grid-row:span 2;padding:0;background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.card.feat img{width:100%;aspect-ratio:4/3;object-fit:cover;background:radial-gradient(circle at 50% 70%,#4a3c30,#2A221C)}
+.card.feat .in{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card.feat p{color:#d8ccbb}.card.feat .k{color:#bfae98}.card.feat .k em{background:#3d332a}
+@media (max-width:900px){.hl{grid-template-columns:1fr 1fr}.card.feat{grid-row:auto;grid-column:1/-1}}
+@media (max-width:560px){.hl{grid-template-columns:1fr}}
+
+/* scenes */
+#scenes{padding-top:0}
+.sc{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}
+.sc figure{position:relative;border-radius:var(--r);overflow:hidden}
+.sc figure:first-child{grid-row:span 2}
+.sc img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.sc figure:hover img{transform:scale(1.04)}
+.sc figcaption{position:absolute;bottom:12px;inset-inline-start:12px;background:rgba(251,247,240,.92);padding:4px 12px;border-radius:99px;font-size:13px;font-weight:500}
+@media (max-width:760px){.sc{grid-template-columns:1fr 1fr;grid-template-rows:220px 150px 150px}.sc figure:first-child{grid-column:1/-1;grid-row:auto}}
+
+/* poster */
+#poster{background:linear-gradient(var(--dune),var(--sand))}
+.pz{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.pz .thumb{width:250px;border-radius:12px;overflow:hidden;box-shadow:0 30px 50px -30px rgba(42,34,28,.6),0 0 0 1px var(--line);transform:rotate(-2deg);transition:.4s var(--ease)}
+.pz .thumb:hover{transform:rotate(0) scale(1.02)}
+.pz h2{font-size:30px;font-weight:700;margin:6px 0 8px}
+.pz p{color:var(--earth);max-width:48ch}
+.pz .row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+@media (max-width:640px){.pz{grid-template-columns:1fr;gap:24px}.pz .thumb{width:62%;margin:auto}}
+
+/* footer */
+footer{background:var(--ink);color:#d8ccbb;padding:56px 0 40px;position:relative}
+footer .najdi{position:absolute;top:-13px;left:0;right:0;filter:brightness(.5) sepia(1) hue-rotate(-10deg) saturate(.2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M0 14 L7 5 L14 14 Z M14 14 L21 5 L28 14 Z' fill='%232A221C'/%3E%3C/svg%3E");filter:none;opacity:1}
+.ft{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+footer h4{color:var(--paper);font-size:15px;font-weight:600;margin-bottom:12px}
+footer li{list-style:none;font-size:14.5px;margin-bottom:4px}
+footer .lg{display:flex;gap:16px;align-items:center;background:var(--paper);padding:14px 18px;border-radius:14px;width:max-content;margin-top:16px}
+footer .lg img.aw{height:40px}footer .lg img.ks{height:46px}
+footer .cp{margin-top:40px;padding-top:20px;border-top:1px solid #43382e;font-size:12.5px;color:#9c8e7d;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:760px){.ft{grid-template-columns:1fr}}
+
+/* overlays */
+.ov{position:fixed;inset:0;z-index:100;background:#17120E;display:none;flex-direction:column;color:#efe6d8}
+.ov.open{display:flex}
+.ov .oh{display:flex;align-items:center;justify-content:space-between;padding:12px 16px calc(12px) ;gap:12px;padding-top:max(12px,env(safe-area-inset-top))}
+.ov .oh .t{font-size:14px;color:#cbbfae;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ov .x{width:44px;height:44px;border-radius:50%;background:#2c241d;display:grid;place-items:center;flex:0 0 auto}
+.ov .x svg{width:18px;height:18px;stroke:#fff;stroke-width:2}
+.ov .ob{flex:1;position:relative;display:grid;place-items:center;overflow:hidden;touch-action:pan-y pinch-zoom}
+.ov .ob img{max-width:100%;max-height:100%;object-fit:contain}
+.ov .of{display:flex;align-items:center;justify-content:center;gap:16px;padding:12px;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.ov .rb{background:#2c241d;border-color:#3d332a;color:#fff}
+.ov .count b{color:#fff}
+#pov .ob{display:block;overflow:auto;touch-action:auto;-webkit-overflow-scrolling:touch}
+#pov .ob img{max-height:none;width:100%;max-width:none;margin:auto;transition:width .3s}
+#pov.z .ob img{width:240%}
+@media (min-width:900px){#pov .ob img{width:min(900px,100%)}#pov.z .ob img{width:200%}}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logos">
+      <img class="aw" src="assets/img/award.png" alt="جائزة الأمير عبدالعزيز بن عياف لأنسنة المدن">
+      <i></i>
+      <img class="ks" src="assets/img/ksu.png" alt="جامعة الملك سعود">
+    </div>
+    <nav>
+      <a href="#deck">العرض</a>
+      <a href="#highlights">أبرز ما فيه</a>
+      <a href="#poster">البوستر</a>
+      <a class="pri" href="#deck" data-open="1">ابدأ العرض</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker"><b></b>جائزة الأمير عبدالعزيز بن عياف لأنسنة المدن · 2026</div>
+      <h1>ملتقى <span>الجادة</span></h1>
+      <p class="sub">أنسنة المنطقة الأكاديمية بجامعة الملك سعود: من هيمنة السيارة إلى جادة تجمع الطرق.</p>
+      <p class="note">شاهدت البوستر؟ العرض التقديمي يروي القصة كاملة في 20 شريحة: تحليل الموقع، ومفهوم الأنسنة ورؤيتنا، ثم الفكرة حتى المخطط العام.</p>
+      <div class="cta">
+        <a class="btn" href="#deck" data-open="1">
+          <span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span>
+          <span>شاهد العرض التقديمي<small>20 شريحة · 3 فصول</small></span>
+        </a>
+        <a class="link2" href="#poster">أو افتح البوستر الرقمي</a>
+      </div>
+    </div>
+    <div class="art">
+      <img class="star" src="assets/img/star.webp" alt="" aria-hidden="true">
+      <img class="land" src="assets/img/landmark.webp" alt="مجسم المعلم: ملتقى الجادة">
+      <div class="tag">المعلم<b>ملتقى الجادة</b></div>
+    </div>
+  </div>
+  <div class="wrap stats">
+    <div><b>20</b><span>شريحة في العرض</span></div>
+    <div><b>450<small style="font-size:16px">m</small></b><span>أقصى مسافة مشي للكليات</span></div>
+    <div><b>6</b><span>دقائق من الموقف للكلية</span></div>
+    <div><b>68%</b><span>مساحات مفتوحة في المخطط</span></div>
+  </div>
+  <div class="najdi" style="margin-top:0"></div>
+</section>
+
+<section id="deck">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="num">العرض التقديمي</div>
+        <h2>القصة كاملة، شريحة شريحة</h2>
+      </div>
+      <p>تنقّل بين الفصول الثلاثة، أو اسحب الشريحة بإصبعك. اضغط «ملء الشاشة» لقراءة الخرائط والتفاصيل بوضوح.</p>
+    </div>
+
+    <div class="chapters" id="chapters"></div>
+
+    <div class="stage" id="stage">
+      <img id="slide" src="assets/slides/01.jpg" alt="">
+      <button class="hit prev" aria-label="السابقة" data-d="-1"></button>
+      <button class="hit next" aria-label="التالية" data-d="1"></button>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+
+    <div class="ctrl">
+      <div class="nav">
+        <button class="rb" data-d="-1" aria-label="السابقة"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+        <div class="count"><b id="cur">01</b> / 20</div>
+        <button class="rb" data-d="1" aria-label="التالية"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+      </div>
+      <div class="ttl" id="ttl"></div>
+      <div class="tools">
+        <button class="pill dark" id="fs"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>ملء الشاشة</button>
+        <a class="pill" href="assets/humanization-deck.pdf" download><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>PDF</a>
+      </div>
+    </div>
+    <div class="rotate"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M3 14a9 9 0 0 0 6 6"/></svg>للتفاصيل: افتح ملء الشاشة وأدر جهازك أفقيًا</div>
+
+    <div class="thumbs" id="thumbs"></div>
+  </div>
+</section>
+
+<section id="highlights">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="num">ما لا يتسع له البوستر</div>
+        <h2>أبرز ما في العرض</h2>
+      </div>
+      <p>كل بطاقة تفتح الشريحة التي تشرحها.</p>
+    </div>
+    <div class="hl">
+      <button class="card feat rv" data-go="17">
+        <img src="assets/img/star-dark.webp" alt="" style="object-fit:contain;padding:8%">
+        <div class="in">
+          <div class="k">المعلم <em>17</em></div>
+          <h3>«الطريق الذي يجمع الطرق»</h3>
+          <p>معلم حضري يلتقي فيه مسار الجادة؛ أضلاع شعاعية بحجر رملي ونقش نجدي مستوحى من الدرعية، تحمل هوية جامعة الملك سعود.</p>
+          <span class="go">افتح الشريحة ←</span>
+        </div>
+      </button>
+      <button class="card rv" data-go="4">
+        <div class="k">تحليل الموقع <em>04–08</em></div>
+        <h3>خمس قراءات للموقع</h3>
+        <p>الاستعمالات، المناخ والظل، تدرج الشوارع، هيمنة المواقف السطحية، والنقل العام.</p>
+        <span class="go">ابدأ من التحليل ←</span>
+      </button>
+      <button class="card rv" data-go="16">
+        <div class="k">قياس مسافة الوصول <em>16</em></div>
+        <div class="big">450m <s>بدل 773m</s></div>
+        <p>من 10 دقائق مشي في ممرات غير مهيأة إلى 6 دقائق عبر ممر الكليات المتصل بالمواقف متعددة الأدوار.</p>
+        <span class="go">شاهد المقارنة ←</span>
+      </button>
+      <button class="card rv" data-go="10">
+        <div class="k">المبدأ والرؤية <em>10–12</em></div>
+        <h3>من جين جاكوبز إلى مدينة الـ 15 دقيقة</h3>
+        <p>مفهوم الأنسنة وتطوره، ثم رؤيتنا في ثلاثة موجهات: الجادة محور بصري، تقليل الاعتماد على السيارة، وممرات ضيقة اجتماعية.</p>
+        <span class="go">اقرأ الرؤية ←</span>
+      </button>
+      <button class="card rv" data-go="18">
+        <div class="k">الأثاث وهوية الفراغات <em>18–19</em></div>
+        <h3>9 عناصر بلغة واحدة</h3>
+        <p>لوحات إرشادية، جلسات مظللة، مواقف دراجات، لوحة معلومات ذكية، ممر مظلل وإنارة، بين العمارة النجدية وهوية الجامعة.</p>
+        <span class="go">تصفح العناصر ←</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="scenes">
+  <div class="wrap">
+    <div class="sh rv"><div><div class="num">المشاهد التصميمية</div><h2>كيف سيبدو المكان</h2></div></div>
+    <div class="sc rv">
+      <figure><img src="assets/img/plaza.jpg" alt="ملتقى الجادة" loading="lazy"><figcaption>ملتقى الجادة</figcaption></figure>
+      <figure><img src="assets/img/street.jpg" alt="المنطقة التجارية" loading="lazy"><figcaption>المنطقة التجارية</figcaption></figure>
+      <figure><img src="assets/img/seating.jpg" alt="جلسة هادئة" loading="lazy"><figcaption>جلسة هادئة</figcaption></figure>
+      <figure style="grid-column:2/-1"><img src="assets/img/corridor.jpg" alt="المواقف وممر الكليات" loading="lazy"><figcaption>المواقف وممر الكليات</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="poster">
+  <div class="wrap pz rv">
+    <button class="thumb" id="openPoster" aria-label="افتح البوستر"><img src="assets/img/poster-sm.jpg" alt="البوستر" loading="lazy"></button>
+    <div>
+      <div class="sh" style="margin:0"><div class="num">البوستر الرقمي</div></div>
+      <h2>البوستر بدقة كاملة</h2>
+      <p>النسخة الرقمية من البوستر المعروض، قابلة للتكبير لقراءة القطاعات والبدائل التصميمية ومعايير التقييم.</p>
+      <div class="row">
+        <button class="pill dark" id="openPoster2"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>عرض البوستر</button>
+        <a class="pill" href="#deck" data-open="1">العودة للعرض</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="najdi"></div>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <h4>مشروع أنسنة المنطقة الأكاديمية بجامعة الملك سعود</h4>
+        <p style="font-size:14.5px">مشاركة فريق «ملتقى الجادة» في جائزة الأمير عبدالعزيز بن عياف لأنسنة المدن، 2026م · 1448هـ.</p>
+        <div class="lg"><img class="aw" src="assets/img/award.png" alt=""><img class="ks" src="assets/img/ksu.png" alt=""></div>
+      </div>
+      <div>
+        <h4>الفريق</h4>
+        <ul><li>هاني صالح بافضل</li><li>عبدالله طلال المحمدي</li><li>إياد بندر السلمي</li></ul>
+      </div>
+      <div>
+        <h4>الجهة</h4>
+        <ul><li>جامعة الملك سعود</li><li>كلية العمارة والتخطيط</li><li>قسم التخطيط الحضري والإقليمي</li></ul>
+      </div>
+    </div>
+    <div class="cp"><span>© 2026 فريق ملتقى الجادة</span><span class="en">Multaqa Al-Jadah · KSU</span></div>
+  </div>
+</footer>
+
+<!-- fullscreen deck -->
+<div class="ov" id="dov" role="dialog" aria-label="العرض التقديمي">
+  <div class="oh"><span class="t" id="dtt"></span><button class="x" data-close aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="ob" id="dob"><img id="dimg" alt=""></div>
+  <div class="of">
+    <button class="rb" data-d="-1" aria-label="السابقة"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    <div class="count"><b id="dcur">01</b> / 20</div>
+    <button class="rb" data-d="1" aria-label="التالية"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  </div>
+</div>
+<!-- poster -->
+<div class="ov" id="pov" role="dialog" aria-label="البوستر">
+  <div class="oh"><span class="t">البوستر الرقمي · اضغط مرتين للتكبير</span>
+    <div style="display:flex;gap:8px"><button class="x" id="pz" aria-label="تكبير"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></button><button class="x" data-close aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div>
+  <div class="ob"><img id="pimg" alt="البوستر"></div>
+</div>
+
+<script>
+const S=[["الغلاف",0],["الفهرس",0],["فاصل الفصل الأول",1],["استعمالات الحرم الجامعي",1],["المناخ",1],["تدرجات الشوارع",1],["هيمنة السيارات على الموقع",1],["النقل العام",1],
+["فاصل الفصل الثاني",2],["ما هو مفهوم أنسنة المدن؟",2],["كيف ظهر مفهوم أنسنة المدن؟",2],["رؤيتنا التصميمية وموجهاتنا",2],
+["فاصل الفصل الثالث",3],["منطلق الفكرة التصميمية: التدرج الشعاعي",3],["الفكرة التصميمية: الرسم التفصيلي",3],["تفعيل ممر الكليات والربط مع المواقف",3],["المعلم: ملتقى الجادة",3],["الأثاث وهوية الفراغات",3],["الأثاث وهوية الفراغات: العناصر الذكية",3],["المخطط العام",3]];
+const C=[[1,"تحليل الموقع",3,8],[2,"المبدأ والرؤية",9,12],[3,"من الفكرة للمخطط",13,20]];
+const pad=n=>String(n).padStart(2,"0"), src=n=>`assets/slides/${pad(n)}.jpg`;
+let i=1; const N=S.length, $=s=>document.querySelector(s);
+const chEl=$("#chapters"), thEl=$("#thumbs");
+C.forEach(([k,t,a,b])=>{const e=document.createElement("button");e.className="chap";e.dataset.go=a;e.innerHTML=`<b>${pad(k)}</b><div><span>${t}</span><small>الشرائح ${pad(a)}–${pad(b)}</small></div>`;chEl.append(e)});
+S.forEach((s,k)=>{const e=document.createElement("button");e.dataset.go=k+1;e.setAttribute("aria-label",s[0]);e.innerHTML=`<img src="assets/thumbs/${pad(k+1)}.jpg" alt="" loading="lazy"><span>${pad(k+1)}</span>`;thEl.append(e)});
+const pre=n=>{if(n>=1&&n<=N){const im=new Image();im.src=src(n)}};
+function show(n,instant){
+  n=Math.max(1,Math.min(N,n)); if(n===i&&!instant&&$("#slide").getAttribute("src")===src(n))return; i=n;
+  const im=$("#slide"); im.classList.add("fade");
+  const nx=new Image(); nx.onload=()=>{im.src=src(i);im.alt=S[i-1][0];im.classList.remove("fade")}; nx.src=src(i);
+  $("#dimg").src=src(i); $("#cur").textContent=$("#dcur").textContent=pad(i);
+  const ch=S[i-1][1]; $("#ttl").innerHTML=`${S[i-1][0]}<small>${ch?`الفصل ${pad(ch)} · ${C[ch-1][1]}`:"مقدمة العرض"}</small>`;
+  $("#dtt").textContent=`${pad(i)} · ${S[i-1][0]}`;
+  $("#bar").style.width=(i/N*100)+"%";
+  chEl.querySelectorAll(".chap").forEach((e,k)=>e.classList.toggle("on",ch===k+1));
+  thEl.querySelectorAll("button").forEach((e,k)=>{e.classList.toggle("on",k+1===i);if(k+1===i){const L=e.offsetLeft-thEl.offsetLeft-thEl.clientWidth/2+e.clientWidth/2;thEl.scrollTo({left:L,behavior:"smooth"})}});
+  pre(i+1);pre(i-1);history.replaceState(null,"","#s="+i);
+}
+document.addEventListener("click",e=>{
+  const d=e.target.closest("[data-d]"); if(d){show(i+ +d.dataset.d);return}
+  const g=e.target.closest("[data-go]"); if(g){show(+g.dataset.go); if(!g.closest("#deck")) $("#deck").scrollIntoView({behavior:"smooth"}); return}
+  if(e.target.closest("[data-close]")){document.querySelectorAll(".ov").forEach(o=>o.classList.remove("open","z"));document.body.style.overflow="";return}
+  const o=e.target.closest("[data-open]"); if(o){e.preventDefault();$("#deck").scrollIntoView({behavior:"smooth"})}
+});
+const openDeck=()=>{$("#dov").classList.add("open");document.body.style.overflow="hidden";$("#dimg").src=src(i)};
+$("#fs").onclick=openDeck;
+$("#stage").addEventListener("dblclick",openDeck);
+const openPoster=()=>{const p=$("#pimg");if(!p.src)p.src="assets/img/poster.jpg";$("#pov").classList.add("open");document.body.style.overflow="hidden"};
+$("#openPoster").onclick=openPoster;$("#openPoster2").onclick=openPoster;
+$("#pz").onclick=()=>$("#pov").classList.toggle("z");
+$("#pimg").addEventListener("dblclick",()=>$("#pov").classList.toggle("z"));
+document.addEventListener("keydown",e=>{
+  if(e.key==="ArrowLeft")show(i+1); else if(e.key==="ArrowRight")show(i-1);
+  else if(e.key==="Escape")document.querySelector("[data-close]").click();
+});
+// swipe (RTL: swipe toward the right = next)
+function swipe(el){let x0=null,y0=0,t=0;el.addEventListener("touchstart",e=>{if(e.touches.length>1){x0=null;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY;t=Date.now()},{passive:true});
+ el.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4&&Date.now()-t<700){show(i+(dx>0?1:-1))}x0=null},{passive:true})}
+swipe($("#stage"));swipe($("#dob"));
+const h=location.hash.match(/s=(\d+)/); i=0; show(h?+h[1]:1,true);
+if(h) setTimeout(()=>$("#deck").scrollIntoView(),50);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
