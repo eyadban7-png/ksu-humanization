@@ -81,7 +81,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .hero .wrap.stats{grid-template-columns:repeat(2,1fr)}
   .hero{padding-top:30px}
   .hero .wrap{grid-template-columns:1fr}
-  .art{order:-1;max-width:440px;width:100%;margin:0 auto -10px}
+  .art{order:-1;max-width:300px;width:78%;margin:0 auto -14px}
+  .art .tag{display:none}
+  .hero h1{margin-top:10px}
+  .hero .note{margin-top:14px;font-size:14px}
+  .cta{margin-top:20px}
   .stats div:nth-child(3){border:0}
   .stats div:nth-child(n+3){border-top:1px solid var(--line)}
 }
@@ -411,7 +415,7 @@ const C=[[1,"تحليل الموقع",3,8],[2,"المبدأ والرؤية",9,12
 const pad=n=>String(n).padStart(2,"0"), src=n=>`assets/slides/${pad(n)}.jpg`;
 let i=1; const N=S.length, $=s=>document.querySelector(s);
 const chEl=$("#chapters"), thEl=$("#thumbs");
-C.forEach(([k,t,a,b])=>{const e=document.createElement("button");e.className="chap";e.dataset.go=a;e.innerHTML=`<b>${pad(k)}</b><div><span>${t}</span><small>الشرائح ${pad(a)}–${pad(b)}</small></div>`;chEl.append(e)});
+C.forEach(([k,t,a,b])=>{const e=document.createElement("button");e.className="chap";e.dataset.go=a;e.innerHTML=`<b>${pad(k)}</b><div><span>${t}</span><small>الشرائح <span dir="ltr">${pad(a)}–${pad(b)}</span></small></div>`;chEl.append(e)});
 S.forEach((s,k)=>{const e=document.createElement("button");e.dataset.go=k+1;e.setAttribute("aria-label",s[0]);e.innerHTML=`<img src="assets/thumbs/${pad(k+1)}.jpg" alt="" loading="lazy"><span>${pad(k+1)}</span>`;thEl.append(e)});
 const pre=n=>{if(n>=1&&n<=N){const im=new Image();im.src=src(n)}};
 function show(n,instant){
