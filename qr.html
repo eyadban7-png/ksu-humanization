@@ -63,11 +63,31 @@ body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);di
 .foot b{color:var(--ink);font-weight:600;display:block;font-size:14px}
 .foot .r{text-align:left}
 .land{position:absolute;bottom:0;left:50%;width:300px;margin-left:-150px;opacity:.22;filter:sepia(.3)}
+.vdiv{display:none}
+/* iPad Pro 11" landscape canvas: 1194 x 834 pt */
+.cv.ls{width:1194px;height:834px;background:
+  radial-gradient(48% 60% at 28% 50%,rgba(196,154,99,.26),transparent 72%),
+  radial-gradient(40% 40% at 100% 0%,rgba(10,136,195,.07),transparent 70%),var(--sand)}
+.ls .star-bg{width:760px;left:-30px;top:37px;margin:0;opacity:.08}
+.ls .qrwrap{top:191px;left:104px;margin:0}
+.ls .vdiv{display:block;position:absolute;left:656px;top:120px;bottom:120px;width:1px;background:linear-gradient(transparent,var(--line) 20%,var(--line) 80%,transparent)}
+.ls .head{top:66px;left:auto;right:84px;width:430px;justify-content:flex-start;gap:22px}
+.ls .head .mid{order:3;text-align:right}
+.ls .head .ks{order:1;height:58px}.ls .head .aw{order:2;height:50px}
+.ls .title{top:190px;left:auto;right:84px;width:440px;text-align:right}
+.ls .title h1{font-size:80px}
+.ls .cap{top:448px;left:auto;right:84px;width:440px;text-align:right}
+.ls .cap h2{font-size:26px}
+.ls .chips{justify-content:flex-start}
+.ls .land{display:none}
+.ls .foot{bottom:58px;left:auto;right:84px;width:440px;flex-direction:column;align-items:flex-start;gap:14px}
+.ls .foot .r{text-align:right}
 </style>
 </head>
 <body>
 <div class="cv" id="cv">
   <div class="najdi" style="top:0"></div>
+  <i class="vdiv"></i>
   <img class="star-bg" src="assets/img/star.webp" alt="">
   <div class="head">
     <img class="ks" src="assets/img/ksu.png" alt="جامعة الملك سعود">
@@ -107,7 +127,8 @@ body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);di
 </div>
 <script>
 const cv=document.getElementById("cv");
-function fit(){const s=Math.min(innerWidth/834,innerHeight/1194);cv.style.transform=`scale(${s})`}
+const force=new URLSearchParams(location.search);
+function fit(){const ls=force.has("l")||(!force.has("p")&&innerWidth>innerHeight);cv.classList.toggle("ls",ls);const W=ls?1194:834,H=ls?834:1194;const s=Math.min(innerWidth/W,innerHeight/H);cv.style.transform=`scale(${s})`}
 addEventListener("resize",fit);fit();
 </script>
 </body>
